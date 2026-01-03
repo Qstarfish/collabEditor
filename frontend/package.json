@@ -1,0 +1,40 @@
+{
+  "name": "frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.1.0",
+    "@tiptap/extension-collaboration": "^2.1.13",
+    "@tiptap/extension-collaboration-cursor": "^2.1.13",
+    "@tiptap/starter-kit": "^2.1.13",
+    "@tiptap/vue-3": "^2.1.13",
+    "@types/lodash": "^4.17.21",
+    "@types/markdown-it": "^14.1.2",
+    "@types/turndown": "^5.0.6",
+    "axios": "^1.6.0",
+    "date-fns": "^4.1.0",
+    "element-plus": "^2.4.2",
+    "lodash": "^4.17.21",
+    "markdown-it": "^14.1.0",
+    "pinia": "^2.1.7",
+    "turndown": "^7.2.2",
+    "vue": "^3.3.4",
+    "vue-router": "^4.2.5",
+    "y-websocket": "^1.5.0",
+    "yjs": "^13.6.10"
+  },
+  "devDependencies": {
+    "@types/node": "^20.9.0",
+    "@vitejs/plugin-vue": "^4.4.0",
+    "sass": "^1.69.5",
+    "typescript": "^5.2.2",
+    "vite": "^4.5.0",
+    "vue-tsc": "^3.2.1"
+  }
+}
